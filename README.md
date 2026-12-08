@@ -1,6 +1,6 @@
 <h1 align="center">¡Hola a todos! 👋 Mi nombre es Maicol Andrey Ruiz Gaitán 🚀</h1>
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F75023&width=600&height=50&lines=Ingeniero%C3%ADa+de+Sistemas;Desarrollador+Full+Stack;Apasionado+por+la+programaci%C3%B3n;Siempre+listo+para+aprender+cosas+nuevas">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F75023&width=600&height=50&lines=Ingeniero+de+Sistemas;Desarrollador+Full+Stack;Apasionado+por+la+programaci%C3%B3n;Siempre+listo+para+aprender+cosas+nuevas">
 </p>
 
 
